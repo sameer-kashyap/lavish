@@ -1,0 +1,77 @@
+Title: Hostel Student Login Dashboard
+
+Description:
+Create a clean, modern, and mobile-friendly student login dashboard for my hostel business bedd.in
+. The dashboard should be simple, easy to operate, and allow students to access all hostel services without complications.
+
+Core Sections in the Dashboard:
+
+Dashboard (Home Page)
+
+Welcome message with student’s name.
+
+Quick overview: Room Number, Rent Due, Today’s Food Menu.
+
+Notifications panel (e.g., payment reminder, complaint status, laundry update).
+
+Profile
+
+Student details: Name, Email, Phone, DOB, Height, Weight, Blood Group, Marital Status.
+
+Family info: Father’s/Mother’s Name, Guardian details.
+
+Address info: Current & Permanent Address.
+
+Institute info: Name, Address, Profession.
+
+Stay details: Start date, End date, Preferred floor.
+
+Medical info: Past medical history.
+
+Uploads: Profile Picture, Institute ID Card, Valid ID Proof.
+
+Room Details
+
+Room number, AC/Non-AC status, Booking seat, Monthly fee.
+
+Payment barcode (QR code for UPI).
+
+Upload transaction proof (JPG/PNG/PDF).
+
+List of past payment receipts.
+
+Daily Food Menu
+
+Weekly table view (Breakfast, Lunch, Dinner with time slots).
+
+Search option for quick lookup.
+
+Complaint Section
+
+Complaint form: Date, Complaint details, Name, Phone, Room number.
+
+View submitted complaints by phone number.
+
+Laundry Management
+
+Submit laundry request: Name, Phone number, Room number, Cloth details, Date, Upload cloth image.
+
+View laundry history by phone number.
+
+Logout
+
+Simple button to log out and return to the login screen.
+
+Design Requirements:
+
+User-friendly: Easy navigation with sidebar menu (Dashboard, Profile, Room Details, Food Menu, Complaint, Laundry, Logout).
+
+Mobile-first design: Optimized for both smartphones and desktop.
+
+Clean UI: Minimal, professional, and modern design with icons.
+
+Upload Support: JPG, PNG, PDF files where required.
+
+Search & Filter: In food menu and complaint/laundry history.
+
+Security: Student data and ID proof must not be editable after upload.
